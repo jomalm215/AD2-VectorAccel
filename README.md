@@ -1,10 +1,9 @@
 # AD2 VectorAccel
 
-I was cleaning up my room and found an Analog Discovery 2. Learning about this device and the internals just as a fun exercise.
+I was cleaning up my room and found an Analog Discovery 2. I started this project because the AD2 is something I used as a test instrument (as a student and TA), but inside it is a real Xilinx Spartan-6 FPGA that normally stays hidden behind the Digilent WaveForms software stack. I wanted to see how far I could push the hardware beyond its intended use: first by understanding how the FPGA is configured, then by designing and verifying my own accelerator architecture around it. The result is part FPGA design project, part reverse-engineering study, and part exercise in turning an off-the-shelf lab tool into a more general-purpose compute platform.
 
-Engineering research into whether the Xilinx Spartan-6 FPGA inside a Digilent
-Analog Discovery 2 can be safely and reproducibly repurposed as a USB-attached
-compute accelerator.
+Thesis: Engineering research into whether the Xilinx Spartan-6 FPGA inside a Digilent
+Analog Discovery 2 can be safely and reproducibly repurposed as a compute accelerator.
 
 > **Current result:** The accelerator RTL is verified, and the AD2's normal
 > Spartan-6 configuration traffic has been passively identified and decoded.
