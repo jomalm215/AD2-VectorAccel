@@ -226,7 +226,8 @@ Read [SAFETY.md](SAFETY.md) before any hardware work.
 
 ## License
 
-No public license has been selected yet. Until the repository owner adds one,
-the source is not offered under an open-source license. Reasonable options to
-review include MIT or Apache-2.0 for code, with explicit consideration of how
-hardware design files and documentation should be licensed.
+Software in this repository is licensed under the [Apache License 2.0](LICENSE).
+
+Hardware design files and project documentation are currently provided for
+reference and research purposes. Their licensing may be defined separately as
+the project develops.
