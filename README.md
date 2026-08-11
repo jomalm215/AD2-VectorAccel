@@ -1,5 +1,7 @@
 # AD2 VectorAccel
 
+I was cleaning up my room and found an Analog Discovery 2. Learning about this device and the internals just as a fun exercise.
+
 Engineering research into whether the Xilinx Spartan-6 FPGA inside a Digilent
 Analog Discovery 2 can be safely and reproducibly repurposed as a USB-attached
 compute accelerator.
