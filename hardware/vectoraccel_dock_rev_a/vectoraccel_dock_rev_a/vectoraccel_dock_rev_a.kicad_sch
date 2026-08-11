@@ -1,0 +1,266 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "5117a85b-31ca-4209-a835-e04d7cad0127")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 24.765 35.56)
+		(size 21.59 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0a2014d1-174d-4d48-a325-812864045541")
+		(property "Sheetname" "00_ad2_interface"
+			(at 24.765 34.8484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "00_ad2_interface.kicad_sch"
+			(at 24.765 48.8446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "vectoraccel_dock_rev_a"
+				(path "/5117a85b-31ca-4209-a835-e04d7cad0127"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 139.065)
+		(size 24.13 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3dbc2fc3-ec86-45c9-b764-143006672904")
+		(property "Sheetname" "05_expansion"
+			(at 25.4 138.3534 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_expansion.kicad_sch"
+			(at 25.4 151.0796 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "vectoraccel_dock_rev_a"
+				(path "/5117a85b-31ca-4209-a835-e04d7cad0127"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.765 57.15)
+		(size 22.225 12.065)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "561bc193-af45-491e-8f5a-ea0967237ef2")
+		(property "Sheetname" "01_power"
+			(at 24.765 56.4384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_power.kicad_sch"
+			(at 24.765 69.7996 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "vectoraccel_dock_rev_a"
+				(path "/5117a85b-31ca-4209-a835-e04d7cad0127"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.765 76.835)
+		(size 22.86 12.065)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7902a1c5-f67f-47c8-a3c1-526fff1fe5c5")
+		(property "Sheetname" "02_memory"
+			(at 24.765 76.1234 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_memory.kicad_sch"
+			(at 24.765 89.4846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "vectoraccel_dock_rev_a"
+				(path "/5117a85b-31ca-4209-a835-e04d7cad0127"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 97.155)
+		(size 24.13 12.065)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "966a65f6-06f4-470f-b754-a0ca57d4bcc6")
+		(property "Sheetname" "03_user_IO"
+			(at 24.13 96.4434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_user_IO.kicad_sch"
+			(at 24.13 109.8046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "vectoraccel_dock_rev_a"
+				(path "/5117a85b-31ca-4209-a835-e04d7cad0127"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.765 117.475)
+		(size 24.13 12.065)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "bcc11e10-345a-4514-b831-2c8e7c92bd71")
+		(property "Sheetname" "04_UART"
+			(at 24.765 116.7634 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_UART.kicad_sch"
+			(at 24.765 130.1246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "vectoraccel_dock_rev_a"
+				(path "/5117a85b-31ca-4209-a835-e04d7cad0127"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

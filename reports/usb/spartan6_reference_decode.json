@@ -1,0 +1,3615 @@
+{
+  "auto_crc_values": 72,
+  "command_sequence": [
+    "RCRC",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "MFW",
+    "WCFG",
+    "WCFG",
+    "GRESTORE",
+    "LFRM",
+    "GRESTORE",
+    "START",
+    "DESYNC"
+  ],
+  "decoder": "independent reference decoder",
+  "events": [
+    {
+      "offset": 20,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 24,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 26,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FLR",
+      "word_count": 1
+    },
+    {
+      "offset": 30,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "COR1",
+      "word_count": 1
+    },
+    {
+      "offset": 34,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "COR2",
+      "word_count": 1
+    },
+    {
+      "offset": 38,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "IDCODE",
+      "word_count": 2
+    },
+    {
+      "offset": 44,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MASK",
+      "word_count": 1
+    },
+    {
+      "offset": 48,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CTL",
+      "word_count": 1
+    },
+    {
+      "offset": 52,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 54,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 56,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 58,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 60,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 62,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 64,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 66,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 68,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 70,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 72,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 74,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 76,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 78,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 80,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 82,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 84,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 86,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CCLK_FREQ",
+      "word_count": 1
+    },
+    {
+      "offset": 90,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "PWRDN_REG",
+      "word_count": 1
+    },
+    {
+      "offset": 94,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "EYE_MASK",
+      "word_count": 1
+    },
+    {
+      "offset": 98,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "HC_OPT_REG",
+      "word_count": 1
+    },
+    {
+      "offset": 102,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CWDT",
+      "word_count": 1
+    },
+    {
+      "offset": 106,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "PU_GWE",
+      "word_count": 1
+    },
+    {
+      "offset": 110,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "PU_GTS",
+      "word_count": 1
+    },
+    {
+      "offset": 114,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MODE_REG",
+      "word_count": 1
+    },
+    {
+      "offset": 118,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "GENERAL1",
+      "word_count": 1
+    },
+    {
+      "offset": 122,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "GENERAL2",
+      "word_count": 1
+    },
+    {
+      "offset": 126,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "GENERAL3",
+      "word_count": 1
+    },
+    {
+      "offset": 130,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "GENERAL4",
+      "word_count": 1
+    },
+    {
+      "offset": 134,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "GENERAL5",
+      "word_count": 1
+    },
+    {
+      "offset": 138,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "SEU_OPT",
+      "word_count": 1
+    },
+    {
+      "offset": 142,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "EXP_SIGN",
+      "word_count": 2
+    },
+    {
+      "offset": 148,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 150,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 152,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 158,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 162,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 65
+    },
+    {
+      "offset": 302,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 306,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 308,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 310,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 312,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 314,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 316,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 318,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 320,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 322,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 332,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 338,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 348,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 354,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 364,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 370,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 380,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 386,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 396,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 402,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 412,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 418,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 428,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 434,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 444,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 450,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 460,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 466,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 476,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 482,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 492,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 498,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 508,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 514,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 524,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 530,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 540,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 546,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 556,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 562,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 572,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 578,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 588,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 594,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 604,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 610,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 620,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 626,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 636,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 642,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 652,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 658,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 668,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 674,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 684,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 690,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 700,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 706,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 716,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 722,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 732,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 738,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 748,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 754,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 758,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 325
+    },
+    {
+      "offset": 1418,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 1424,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 715
+    },
+    {
+      "offset": 2864,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 2870,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 455
+    },
+    {
+      "offset": 3790,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 3796,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 4066,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 4072,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 4602,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 4608,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5590
+    },
+    {
+      "offset": 15798,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 15804,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 65
+    },
+    {
+      "offset": 15944,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 15948,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 15950,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 15952,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 15954,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 15956,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 15958,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 15960,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 15962,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 15964,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 15974,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 15980,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 15990,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 15996,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 16000,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 65
+    },
+    {
+      "offset": 16140,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 16144,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 16146,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 16148,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 16150,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 16152,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 16154,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 16156,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 16158,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 16160,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 16170,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 16176,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 16186,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 16192,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 16196,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5395
+    },
+    {
+      "offset": 26996,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 27002,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 10075
+    },
+    {
+      "offset": 47162,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 47168,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 13325
+    },
+    {
+      "offset": 73828,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 73834,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 74104,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 74110,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5395
+    },
+    {
+      "offset": 84910,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 84916,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 4160
+    },
+    {
+      "offset": 93246,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 93252,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 325
+    },
+    {
+      "offset": 93912,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 93918,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 325
+    },
+    {
+      "offset": 94578,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 94584,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 95114,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 95120,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 195
+    },
+    {
+      "offset": 95520,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 95526,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 715
+    },
+    {
+      "offset": 96966,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 96970,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 96972,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 96974,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 96976,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 96978,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 96980,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 96982,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 96984,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 96986,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 96996,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97002,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97012,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97018,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97028,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97034,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97044,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97050,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97060,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97066,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97076,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97082,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97092,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97098,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97108,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97114,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97124,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97130,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97140,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97146,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97156,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97162,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97172,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97178,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97188,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97194,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97204,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97210,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97220,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97226,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97236,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97242,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97252,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97258,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 97268,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97274,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 97278,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 97808,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 97814,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 1040
+    },
+    {
+      "offset": 99904,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 99910,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 100180,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 100186,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 100456,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 100462,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5590
+    },
+    {
+      "offset": 111652,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 111658,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 65
+    },
+    {
+      "offset": 111798,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 111802,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 111804,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 111806,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 111808,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 111810,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 111812,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 111814,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 111816,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 111818,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 111828,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 111834,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 111844,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 111850,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 111854,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 65
+    },
+    {
+      "offset": 111994,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 111998,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 112000,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 112002,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 112004,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 112006,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 112008,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 112010,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 112012,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 112014,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 112024,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 112030,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 112040,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 112046,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 112050,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5395
+    },
+    {
+      "offset": 122850,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 122856,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 23400
+    },
+    {
+      "offset": 169666,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 169672,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5525
+    },
+    {
+      "offset": 180732,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 180738,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 4485
+    },
+    {
+      "offset": 189718,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 189724,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 585
+    },
+    {
+      "offset": 190904,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 190910,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 191440,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 191446,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 191976,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 191982,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 715
+    },
+    {
+      "offset": 193422,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 193426,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 193428,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 193430,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 193432,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 193434,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 193436,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 193438,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 193440,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 193442,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193452,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193458,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193468,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193474,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193484,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193490,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193500,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193506,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193516,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193522,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193532,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193538,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193548,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193554,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193564,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193570,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193580,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193586,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193596,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193602,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193612,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193618,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193628,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193634,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193644,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193650,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193660,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193666,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193676,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193682,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193692,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193698,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193708,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193714,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193724,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193730,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193740,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193746,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193756,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193762,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193772,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193778,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193788,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193794,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193804,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193810,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 193820,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 193826,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 193830,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 1040
+    },
+    {
+      "offset": 195920,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 195926,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 196196,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 196202,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 196472,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 196478,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 196748,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 196754,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 197024,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 197030,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 3705
+    },
+    {
+      "offset": 204450,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 204456,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 1885
+    },
+    {
+      "offset": 208236,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 208242,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 65
+    },
+    {
+      "offset": 208382,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 208386,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 208388,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 208390,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 208392,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 208394,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 208396,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 208398,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 208400,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 208402,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 208412,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 208418,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 208428,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 208434,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 208438,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 3575
+    },
+    {
+      "offset": 215598,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 215604,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 1885
+    },
+    {
+      "offset": 219384,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 219390,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 10075
+    },
+    {
+      "offset": 239550,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 239556,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 13325
+    },
+    {
+      "offset": 266216,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 266222,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5525
+    },
+    {
+      "offset": 277282,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 277288,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 4225
+    },
+    {
+      "offset": 285748,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 285754,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 780
+    },
+    {
+      "offset": 287324,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 287330,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 287860,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 287866,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 288396,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 288402,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 975
+    },
+    {
+      "offset": 290362,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 290366,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 290368,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 290370,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 290372,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 290374,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 290376,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 290378,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 290380,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 290382,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290392,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290398,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290408,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290414,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290424,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290430,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290440,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290446,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290456,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290462,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290472,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290478,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290488,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290494,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290504,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290510,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290520,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290526,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290536,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290542,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290552,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290558,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290568,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290574,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290584,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290590,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290600,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290606,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290616,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290622,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290632,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290638,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290648,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290654,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290664,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290670,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290680,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290686,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290696,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290702,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290712,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290718,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 290728,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 290734,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 290738,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 1040
+    },
+    {
+      "offset": 292828,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 292834,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 293364,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 293370,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5590
+    },
+    {
+      "offset": 304560,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 304566,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 65
+    },
+    {
+      "offset": 304706,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 304710,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 304712,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 304714,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 304716,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 304718,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 304720,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 304722,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 304724,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 304726,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 304736,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 304742,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MFWR",
+      "word_count": 4
+    },
+    {
+      "offset": 304752,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 304758,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 304762,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 3575
+    },
+    {
+      "offset": 311922,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 311928,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 1885
+    },
+    {
+      "offset": 315708,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 315714,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 3640
+    },
+    {
+      "offset": 323004,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 323010,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 6435
+    },
+    {
+      "offset": 335890,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 335896,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5525
+    },
+    {
+      "offset": 346956,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 346962,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 7800
+    },
+    {
+      "offset": 362572,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 362578,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 5525
+    },
+    {
+      "offset": 373638,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 373644,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 4225
+    },
+    {
+      "offset": 382104,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 382110,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 325
+    },
+    {
+      "offset": 382770,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 382776,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 383306,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 383312,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 325
+    },
+    {
+      "offset": 383972,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 383978,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 384508,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 384514,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 260
+    },
+    {
+      "offset": 385044,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 385050,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 38838
+    },
+    {
+      "offset": 462736,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "FAR_MAJ",
+      "word_count": 2
+    },
+    {
+      "offset": 462742,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 462746,
+      "operation": "WRITE",
+      "packet_type": "TYPE2",
+      "register": "FDRI",
+      "word_count": 130
+    },
+    {
+      "offset": 463016,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 463020,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 463024,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463026,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463028,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463030,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463032,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 463036,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 463040,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "MASK",
+      "word_count": 1
+    },
+    {
+      "offset": 463044,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CTL",
+      "word_count": 1
+    },
+    {
+      "offset": 463048,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 2
+    },
+    {
+      "offset": 463054,
+      "operation": "WRITE",
+      "packet_type": "TYPE1",
+      "register": "CMD",
+      "word_count": 1
+    },
+    {
+      "offset": 463058,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463060,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463062,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463064,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463066,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463068,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463070,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463072,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463074,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463076,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463078,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463080,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    },
+    {
+      "offset": 463082,
+      "operation": "NOP",
+      "packet_type": "TYPE1",
+      "register": "CRC",
+      "word_count": 0
+    }
+  ],
+  "far_write_packets": 165,
+  "fdri_words": 229938,
+  "final_desync_packet_offset": 463054,
+  "flr": 1072,
+  "idcode": "0x04002093",
+  "idcode_matches_xc6slx16": true,
+  "parsed_through_offset": 463084,
+  "source": {
+    "document": "AMD/Xilinx UG380",
+    "revision": "v2.11, March 22, 2019",
+    "url": "https://docs.amd.com/v/u/en-US/ug380"
+  },
+  "sync_offset": 16,
+  "trailing_hex": "20",
+  "type1_packets": 437,
+  "type2_packets": 72
+}

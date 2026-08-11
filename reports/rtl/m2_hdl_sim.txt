@@ -1,0 +1,10 @@
+[2026-08-11 04:24:34 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module vectoraccel_m2 declared here: design.sv:10
+design.sv:31: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+design.sv:31: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+design.sv:31: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+M2 PASS: 1009 completed cases (1000 randomized) plus reset, busy/start, and consecutive checks
+testbench.sv:287: $finish called at 181716000 (1ps)

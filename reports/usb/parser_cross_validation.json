@@ -1,0 +1,144 @@
+{
+  "classification": "OBSERVED",
+  "status": "PASS",
+  "input_bytes": 463085,
+  "decoder_independence": {
+    "primary": "tools/usb/parse_spartan6_config.py",
+    "reference": "tools/usb/spartan6_decoder_reference.py",
+    "reference_imports_primary": false,
+    "packet_definition_source": "AMD/Xilinx UG380 v2.11"
+  },
+  "comparisons": [
+    {
+      "field": "sync offset",
+      "primary": 16,
+      "reference": 16,
+      "agreement": true
+    },
+    {
+      "field": "valid Type-1 packets",
+      "primary": 437,
+      "reference": 437,
+      "agreement": true
+    },
+    {
+      "field": "valid Type-2 packets",
+      "primary": 72,
+      "reference": 72,
+      "agreement": true
+    },
+    {
+      "field": "AUTO CRC values",
+      "primary": 72,
+      "reference": 72,
+      "agreement": true
+    },
+    {
+      "field": "IDCODE",
+      "primary": "0x04002093",
+      "reference": "0x04002093",
+      "agreement": true
+    },
+    {
+      "field": "XC6SLX16 masked match",
+      "primary": true,
+      "reference": true,
+      "agreement": true
+    },
+    {
+      "field": "FLR",
+      "primary": 1072,
+      "reference": 1072,
+      "agreement": true
+    },
+    {
+      "field": "FAR write packets",
+      "primary": 165,
+      "reference": 165,
+      "agreement": true
+    },
+    {
+      "field": "total FDRI words",
+      "primary": 229938,
+      "reference": 229938,
+      "agreement": true
+    },
+    {
+      "field": "command sequence",
+      "primary": [
+        "RCRC",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "WCFG",
+        "GRESTORE",
+        "LFRM",
+        "GRESTORE",
+        "START",
+        "DESYNC"
+      ],
+      "reference": [
+        "RCRC",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "MFW",
+        "WCFG",
+        "WCFG",
+        "GRESTORE",
+        "LFRM",
+        "GRESTORE",
+        "START",
+        "DESYNC"
+      ],
+      "agreement": true
+    },
+    {
+      "field": "final DESYNC packet offset",
+      "primary": 463054,
+      "reference": 463054,
+      "agreement": true
+    },
+    {
+      "field": "parsed-through offset",
+      "primary": 463084,
+      "reference": 463084,
+      "agreement": true
+    }
+  ],
+  "disagreements": []
+}

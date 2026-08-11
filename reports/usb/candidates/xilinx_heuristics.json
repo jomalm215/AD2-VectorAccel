@@ -1,0 +1,92 @@
+[
+  {
+    "aa995566_offsets_by_transform": {
+      "bit_reversed_each_byte": [
+        19
+      ],
+      "byte_reversed_stream": [],
+      "raw": []
+    },
+    "ascii_xilinx_offset": null,
+    "candidate": "candidate_001.bin",
+    "classification": {
+      "evidence_limit": "No marker, size, or entropy result alone proves FPGA configuration.",
+      "hypothesis": "A long deterministic OUT stream could carry configuration-like data.",
+      "observation": "Heuristics inspect framing markers, entropy, and simple byte transforms."
+    },
+    "first_sync_and_following_64_hex_by_transform": {
+      "bit_reversed_each_byte": "aa99556630a10007200031a1043031413d06316109ee31c20400209330e100cf30c100912000200020002000200020002000200020002000200020002000200020002000"
+    },
+    "length_bytes": 463373,
+    "longest_00_run": 8192,
+    "longest_ff_run": 260,
+    "sha256": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426",
+    "sha256_by_transform": {
+      "bit_reversed_each_byte": "21b6c8ff2ec3648a5d9dd6a5e37168d94a07e59999efda441fbb265d258a660c",
+      "byte_reversed_stream": "d8dca95f55cfa3b2a5194d0a0cb497c4b337fcaca2e7fd4a3788eb072fcf247f",
+      "raw": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426"
+    },
+    "shannon_entropy_bits_per_byte": 3.3066000574903964,
+    "unique_byte_values": 254
+  },
+  {
+    "aa995566_offsets_by_transform": {
+      "bit_reversed_each_byte": [
+        16
+      ],
+      "byte_reversed_stream": [],
+      "raw": []
+    },
+    "ascii_xilinx_offset": null,
+    "candidate": "candidate_001_clock_data.bin",
+    "classification": {
+      "evidence_limit": "No marker, size, or entropy result alone proves FPGA configuration.",
+      "hypothesis": "A long deterministic OUT stream could carry configuration-like data.",
+      "observation": "Heuristics inspect framing markers, entropy, and simple byte transforms."
+    },
+    "first_sync_and_following_64_hex_by_transform": {
+      "bit_reversed_each_byte": "aa99556630a10007200031a1043031413d06316109ee31c20400209330e100cf30c100912000200020002000200020002000200020002000200020002000200020002000"
+    },
+    "length_bytes": 463085,
+    "longest_00_run": 74880,
+    "longest_ff_run": 260,
+    "sha256": "2cbef8b07f4492d985a84bd925d977dd2175d47f082e7cc5f6e3806b38f96cfb",
+    "sha256_by_transform": {
+      "bit_reversed_each_byte": "44eaf1d1a51a32b92676b9c7d14991d7e792040fa0b255f8565e9cd7795b0ecc",
+      "byte_reversed_stream": "1efeae548febe3f0fe4ed905aac4bfa992a5551fa73a3e58daa98b69e16d57f0",
+      "raw": "2cbef8b07f4492d985a84bd925d977dd2175d47f082e7cc5f6e3806b38f96cfb"
+    },
+    "shannon_entropy_bits_per_byte": 3.3019947545990918,
+    "unique_byte_values": 254
+  },
+  {
+    "aa995566_offsets_by_transform": {
+      "bit_reversed_each_byte": [],
+      "byte_reversed_stream": [],
+      "raw": [
+        16
+      ]
+    },
+    "ascii_xilinx_offset": null,
+    "candidate": "candidate_001_clock_data_bit_reversed.bin",
+    "classification": {
+      "evidence_limit": "No marker, size, or entropy result alone proves FPGA configuration.",
+      "hypothesis": "A long deterministic OUT stream could carry configuration-like data.",
+      "observation": "Heuristics inspect framing markers, entropy, and simple byte transforms."
+    },
+    "first_sync_and_following_64_hex_by_transform": {
+      "raw": "aa99556630a10007200031a1043031413d06316109ee31c20400209330e100cf30c100912000200020002000200020002000200020002000200020002000200020002000"
+    },
+    "length_bytes": 463085,
+    "longest_00_run": 74880,
+    "longest_ff_run": 260,
+    "sha256": "44eaf1d1a51a32b92676b9c7d14991d7e792040fa0b255f8565e9cd7795b0ecc",
+    "sha256_by_transform": {
+      "bit_reversed_each_byte": "2cbef8b07f4492d985a84bd925d977dd2175d47f082e7cc5f6e3806b38f96cfb",
+      "byte_reversed_stream": "b4deeaf225ddc2d1e094d42998511a7eb5219609aef20bf7ead4bba0584a8bb1",
+      "raw": "44eaf1d1a51a32b92676b9c7d14991d7e792040fa0b255f8565e9cd7795b0ecc"
+    },
+    "shannon_entropy_bits_per_byte": 3.3019947545990918,
+    "unique_byte_values": 254
+  }
+]

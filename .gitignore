@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# Local logs and benchmark products
+logs/*.jsonl
+!logs/README.md
+reports/*.json
+
+# Simulation products
+build/
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+
+# Xilinx ISE and synthesis/place-route products
+*.bit
+*.bgn
+*.drc
+*.ngc
+*.ngd
+*.ncd
+*.pcf
+*.prj
+*.xst
+*.xrpt
+*.map
+*.mrp
+*.par
+*.pad
+*.ptwx
+*.twr
+*.twx
+*.unroutes
+_xmsgs/
+xlnx_auto_0_xdb/
+isim/
+*.runs/
+
+# KiCad machine/session state and automatic backups (design sources remain public)
+*.kicad_prl
+*.kicad_sch.lck
+*.kicad_pcb.lck
+_autosave-*
+~*.kicad_*
+*-backups/
+*~
+\#auto_saved_files\#
+
+# Private USB evidence and extracted manufacturer configuration data
+*.pcap
+*.pcapng
+usb-captures/**
+!usb-captures/README.md
+reports/usb/candidates/*.bin
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini

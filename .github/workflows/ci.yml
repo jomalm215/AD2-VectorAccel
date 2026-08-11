@@ -1,0 +1,44 @@
+name: hardware-independent CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install --yes iverilog
+
+      - name: Install host package
+        run: python -m pip install --upgrade pip && python -m pip install --editable .
+
+      - name: Compile Python sources
+        run: python -m compileall -q host/python simulation benchmarks tools/usb
+
+      - name: Run hardware-free host tests
+        run: python -m unittest discover -s host/python/tests -p "test_*.py" -v
+
+      - name: Run RTL reference tests
+        run: python -m unittest discover -s simulation -p "test_*.py" -v
+
+      - name: Run public synthetic USB/parser tests
+        run: python -m unittest discover -s tools/usb/tests_public -p "test_*.py" -v
+
+      - name: Run SystemVerilog benches
+        run: bash scripts/test_rtl.sh

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ad2-vectoraccel"
+version = "0.1.0"
+description = "Safe WaveForms SDK host utilities for the AD2 VectorAccel research project"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+vectoraccel = "vectoraccel.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "host/python"}
+
+[tool.setuptools.packages.find]
+where = ["host/python"]

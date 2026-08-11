@@ -1,0 +1,425 @@
+{
+  "candidate_comparison": {
+    "all_three_raw_candidates_byte_identical": true,
+    "all_three_raw_sha256_equal_known": true,
+    "all_three_transport_normalized_streams_byte_identical": true,
+    "classification": "OBSERVED",
+    "cold_a_equals_cold_b": true,
+    "cold_a_equals_original_candidate_001": true,
+    "cold_b_equals_original_candidate_001": true,
+    "known_candidate_found_in_warm_all_out_stream": false,
+    "known_raw_sha256": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426",
+    "normalized_clock_data_bytes": 463085,
+    "normalized_clock_data_sha256_before_bit_reversal": "2cbef8b07f4492d985a84bd925d977dd2175d47f082e7cc5f6e3806b38f96cfb",
+    "normalized_decoded_sha256_after_bit_reversal": "44eaf1d1a51a32b92676b9c7d14991d7e792040fa0b255f8565e9cd7795b0ecc",
+    "warm_8197_byte_out_transfer_count": 0,
+    "warm_large_out_transfer_count": 0
+  },
+  "capture_observations": {
+    "cold_a": {
+      "ad2_node": {
+        "bus": 1,
+        "device_address": 4,
+        "pid": "0x6014",
+        "vid": "0x0403"
+      },
+      "candidate_bytes": 463373,
+      "candidate_delay_after_first_ad2_packet_seconds": 10.537152000000003,
+      "candidate_direction": "OUT",
+      "candidate_duration_seconds": 0.4003440000000005,
+      "candidate_end_frame": 1442,
+      "candidate_end_time_relative_seconds": 28.32795,
+      "candidate_end_timestamp_utc": "<CAPTURE_TIMESTAMP_REDACTED>",
+      "candidate_endpoint": "0x02",
+      "candidate_max_inter_transfer_gap_seconds": 0.00750900000000243,
+      "candidate_present": true,
+      "candidate_sha256": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426",
+      "candidate_start_frame": 1218,
+      "candidate_start_time_relative_seconds": 27.927606,
+      "candidate_start_timestamp_utc": "<CAPTURE_TIMESTAMP_REDACTED>",
+      "candidate_transfer_count": 57,
+      "candidate_transfer_size_distribution": {
+        "4341": 1,
+        "8197": 56
+      },
+      "candidate_transfer_type": "bulk",
+      "capture": "04_cold_open_A.pcapng",
+      "capture_file_sha256": "913eda6806329eed8e6dd16b2f3c1726a6af461557fa78c0f901c0634efb87a9",
+      "captured_endpoint_record_counts": [
+        {
+          "direction": "OUT",
+          "endpoint": "0x00",
+          "packets": 132,
+          "transfer_type": "control"
+        },
+        {
+          "direction": "OUT",
+          "endpoint": "0x02",
+          "packets": 1026,
+          "transfer_type": "bulk"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x80",
+          "packets": 536,
+          "transfer_type": "control"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x81",
+          "packets": 9912,
+          "transfer_type": "bulk"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x81",
+          "packets": 18,
+          "transfer_type": "unknown-254"
+        }
+      ],
+      "classification": "OBSERVED",
+      "measurement_note": "Candidate counts are decoded FTDI application-payload records. Endpoint counts are captured USBPcap records and include submission/completion records."
+    },
+    "cold_b": {
+      "ad2_node": {
+        "bus": 1,
+        "device_address": 4,
+        "pid": "0x6014",
+        "vid": "0x0403"
+      },
+      "candidate_bytes": 463373,
+      "candidate_delay_after_first_ad2_packet_seconds": 8.987997,
+      "candidate_direction": "OUT",
+      "candidate_duration_seconds": 0.3993000000000002,
+      "candidate_end_frame": 1404,
+      "candidate_end_time_relative_seconds": 31.538238,
+      "candidate_end_timestamp_utc": "<CAPTURE_TIMESTAMP_REDACTED>",
+      "candidate_endpoint": "0x02",
+      "candidate_max_inter_transfer_gap_seconds": 0.007393000000000427,
+      "candidate_present": true,
+      "candidate_sha256": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426",
+      "candidate_start_frame": 1180,
+      "candidate_start_time_relative_seconds": 31.138938,
+      "candidate_start_timestamp_utc": "<CAPTURE_TIMESTAMP_REDACTED>",
+      "candidate_transfer_count": 57,
+      "candidate_transfer_size_distribution": {
+        "4341": 1,
+        "8197": 56
+      },
+      "candidate_transfer_type": "bulk",
+      "capture": "06_cold_open_B.pcapng",
+      "capture_file_sha256": "f3c9bb68c0e7c405f6dc53acf61489733c611ad69b2994ba3146f027db1c08a8",
+      "captured_endpoint_record_counts": [
+        {
+          "direction": "OUT",
+          "endpoint": "0x00",
+          "packets": 134,
+          "transfer_type": "control"
+        },
+        {
+          "direction": "OUT",
+          "endpoint": "0x02",
+          "packets": 1034,
+          "transfer_type": "bulk"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x80",
+          "packets": 536,
+          "transfer_type": "control"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x81",
+          "packets": 4746,
+          "transfer_type": "bulk"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x81",
+          "packets": 18,
+          "transfer_type": "unknown-254"
+        }
+      ],
+      "classification": "OBSERVED",
+      "measurement_note": "Candidate counts are decoded FTDI application-payload records. Endpoint counts are captured USBPcap records and include submission/completion records."
+    },
+    "original_candidate_001": {
+      "ad2_node": {
+        "bus": 1,
+        "device_address": 4,
+        "pid": "0x6014",
+        "vid": "0x0403"
+      },
+      "candidate_bytes": 463373,
+      "candidate_delay_after_first_ad2_packet_seconds": 6.942708,
+      "candidate_direction": "OUT",
+      "candidate_duration_seconds": 0.40162100000000045,
+      "candidate_end_frame": 1159,
+      "candidate_end_time_relative_seconds": 7.344329,
+      "candidate_end_timestamp_utc": "<CAPTURE_TIMESTAMP_REDACTED>",
+      "candidate_endpoint": "0x02",
+      "candidate_max_inter_transfer_gap_seconds": 0.007390000000000008,
+      "candidate_present": true,
+      "candidate_sha256": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426",
+      "candidate_start_frame": 935,
+      "candidate_start_time_relative_seconds": 6.942708,
+      "candidate_start_timestamp_utc": "<CAPTURE_TIMESTAMP_REDACTED>",
+      "candidate_transfer_count": 57,
+      "candidate_transfer_size_distribution": {
+        "4341": 1,
+        "8197": 56
+      },
+      "candidate_transfer_type": "bulk",
+      "capture": "02_waveforms_device_open.pcapng",
+      "capture_file_sha256": "9b749bbf13d578270529687ebf3d83bade8ed11fed29e5622cc50ef9a8987cf4",
+      "captured_endpoint_record_counts": [
+        {
+          "direction": "OUT",
+          "endpoint": "0x00",
+          "packets": 132,
+          "transfer_type": "control"
+        },
+        {
+          "direction": "OUT",
+          "endpoint": "0x02",
+          "packets": 1020,
+          "transfer_type": "bulk"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x80",
+          "packets": 280,
+          "transfer_type": "control"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x81",
+          "packets": 10808,
+          "transfer_type": "bulk"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x81",
+          "packets": 18,
+          "transfer_type": "unknown-254"
+        }
+      ],
+      "classification": "OBSERVED",
+      "measurement_note": "Candidate counts are decoded FTDI application-payload records. Endpoint counts are captured USBPcap records and include submission/completion records."
+    },
+    "warm": {
+      "ad2_node": {
+        "bus": 1,
+        "device_address": 4,
+        "pid": "0x6014",
+        "vid": "0x0403"
+      },
+      "candidate_bytes": 0,
+      "candidate_delay_after_first_ad2_packet_seconds": null,
+      "candidate_direction": null,
+      "candidate_duration_seconds": null,
+      "candidate_end_frame": null,
+      "candidate_end_time_relative_seconds": null,
+      "candidate_end_timestamp_utc": null,
+      "candidate_endpoint": null,
+      "candidate_max_inter_transfer_gap_seconds": null,
+      "candidate_present": false,
+      "candidate_sha256": null,
+      "candidate_start_frame": null,
+      "candidate_start_time_relative_seconds": null,
+      "candidate_start_timestamp_utc": null,
+      "candidate_transfer_count": 0,
+      "candidate_transfer_size_distribution": {},
+      "candidate_transfer_type": null,
+      "capture": "05_warm_reopen.pcapng",
+      "capture_file_sha256": "80474500ec4e976fc2a4b227bfe8f045736845a1e18c4247632e662ae8e2acd5",
+      "captured_endpoint_record_counts": [
+        {
+          "direction": "OUT",
+          "endpoint": "0x00",
+          "packets": 124,
+          "transfer_type": "control"
+        },
+        {
+          "direction": "OUT",
+          "endpoint": "0x02",
+          "packets": 562,
+          "transfer_type": "bulk"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x80",
+          "packets": 270,
+          "transfer_type": "control"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x81",
+          "packets": 7616,
+          "transfer_type": "bulk"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x81",
+          "packets": 8,
+          "transfer_type": "unknown-254"
+        }
+      ],
+      "classification": "OBSERVED",
+      "measurement_note": "Candidate counts are decoded FTDI application-payload records. Endpoint counts are captured USBPcap records and include submission/completion records."
+    }
+  },
+  "conclusions": {
+    "candidate_001_is_spartan6_configuration_traffic": {
+      "answer": "YES",
+      "basis": "Three cold candidates are byte-identical; the stream parses through the UG380 grammar with XC6SLX16 IDCODE, WCFG/FDRI, START, and DESYNC evidence.",
+      "classification": "INFERRED",
+      "confidence": "HIGH"
+    },
+    "current_extraction_proven_replay_ready": {
+      "answer": "NO",
+      "basis": "Offline syntax and repeatability do not establish transport semantics, electrical timing, state prerequisites, completeness for replay, or safety.",
+      "classification": "UNKNOWN"
+    },
+    "safe_to_continue_offline_reverse_engineering": {
+      "answer": "YES",
+      "basis": "The pipeline reads immutable capture files and cannot communicate with hardware.",
+      "classification": "INFERRED"
+    },
+    "safe_to_program_custom_fpga_image": {
+      "answer": "NO",
+      "basis": "Programming remains outside the approved safety boundary.",
+      "classification": "UNKNOWN"
+    }
+  },
+  "regression_checks": {
+    "cold_a_candidate_hash_matches_known": true,
+    "cold_b_candidate_hash_matches_known": true,
+    "desync_found": true,
+    "idcode_matches_xc6slx16": true,
+    "normalized_streams_equal": true,
+    "parser_has_no_unexplained_bytes": true,
+    "parser_structurally_complete": true,
+    "raw_candidates_equal": true,
+    "start_found": true,
+    "sync_found": true,
+    "warm_contains_no_candidate": true,
+    "wcfg_found": true
+  },
+  "report": "AD2 M4 cold/warm/cold offline analysis",
+  "reproducibility": "Content is derived from source capture bytes; no wall-clock field is emitted.",
+  "safety": {
+    "classification": "OBSERVED",
+    "device_communication_performed": false,
+    "fpga_programming_performed": false,
+    "method": "Offline reads of supplied PCAPNG and reconstructed local bytes only",
+    "usb_replay_performed": false
+  },
+  "spartan6_parse_summary": {
+    "auto_crc_values": 72,
+    "command_sequence": [
+      "RCRC",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "MFW",
+      "WCFG",
+      "WCFG",
+      "GRESTORE",
+      "LFRM",
+      "GRESTORE",
+      "START",
+      "DESYNC"
+    ],
+    "desync_found": true,
+    "far_write_packets": 165,
+    "final_desync_data_offset": 463056,
+    "final_desync_packet_offset": 463054,
+    "flr": 1072,
+    "idcode": "0x04002093",
+    "idcode_matches_xc6slx16": true,
+    "parsed_through_offset": 463084,
+    "pre_sync_bytes": 16,
+    "start_found": true,
+    "structural_complete": true,
+    "structural_failure_count": 0,
+    "sync_offset": 16,
+    "total_fdri_bytes": 459876,
+    "total_fdri_words": 229938,
+    "total_normalized_bytes": 463085,
+    "total_parsed_bytes_including_sync": 463068,
+    "total_unparsed_bytes": 17,
+    "trailing_partial_bytes": 1,
+    "unexplained_unparsed_bytes": 0,
+    "valid_type1_packets": 437,
+    "valid_type2_packets": 72,
+    "wcfg_found": true
+  },
+  "tooling": {
+    "parser_definition_source": {
+      "bitstream_structure_table": "5-50",
+      "command_table": "5-33",
+      "document": "AMD/Xilinx UG380, Spartan-6 FPGA Configuration User Guide",
+      "idcode_table": "5-13",
+      "packet_tables": [
+        "5-23",
+        "5-24",
+        "5-25",
+        "5-26",
+        "5-27",
+        "5-28",
+        "5-29"
+      ],
+      "register_table": "5-30",
+      "revision": "v2.11, March 22, 2019",
+      "url": "https://docs.amd.com/v/u/en-US/ug380"
+    },
+    "tshark_version": "TShark (Wireshark) 4.6.7 (v4.6.7-0-gb439fb7b47a9)."
+  },
+  "transport_extraction": {
+    "cold_a": {
+      "classification": "INFERRED AD2 transport extraction validated by internal length invariants",
+      "normalized_bytes": 463085,
+      "normalized_sha256_before_bit_reversal": "2cbef8b07f4492d985a84bd925d977dd2175d47f082e7cc5f6e3806b38f96cfb",
+      "raw_bytes": 463373,
+      "raw_sha256": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426",
+      "removed_bytes": 288,
+      "transfer_count": 57
+    },
+    "cold_b": {
+      "classification": "INFERRED AD2 transport extraction validated by internal length invariants",
+      "normalized_bytes": 463085,
+      "normalized_sha256_before_bit_reversal": "2cbef8b07f4492d985a84bd925d977dd2175d47f082e7cc5f6e3806b38f96cfb",
+      "raw_bytes": 463373,
+      "raw_sha256": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426",
+      "removed_bytes": 288,
+      "transfer_count": 57
+    },
+    "original_candidate_001": {
+      "classification": "INFERRED AD2 transport extraction validated by internal length invariants",
+      "normalized_bytes": 463085,
+      "normalized_sha256_before_bit_reversal": "2cbef8b07f4492d985a84bd925d977dd2175d47f082e7cc5f6e3806b38f96cfb",
+      "raw_bytes": 463373,
+      "raw_sha256": "dc72b0473edf4c39cfc97e381ac09fc69f3830d1c73357fdda3a8e5af0de6426",
+      "removed_bytes": 288,
+      "transfer_count": 57
+    }
+  }
+}

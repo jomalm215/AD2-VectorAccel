@@ -1,0 +1,163 @@
+{
+  "capture": "01_enumeration_only.pcapng",
+  "capture_sha256": "01d64ceadf19d8c5b4f210d476c2cba6e59144137330d9662ebbd1ccce68fcbf",
+  "phases": [
+    {
+      "classification": "HYPOTHESIS phase bounded from observed timing/traffic transitions",
+      "control_request_patterns": [
+        {
+          "bm_request_type": 192,
+          "count": 128,
+          "direction": "IN",
+          "ftdi_request": 144,
+          "index": null,
+          "requested_length": null,
+          "usb_request": null,
+          "value": null
+        },
+        {
+          "bm_request_type": 128,
+          "count": 1,
+          "direction": "IN",
+          "ftdi_request": null,
+          "index": null,
+          "requested_length": 18,
+          "usb_request": 6,
+          "value": null
+        },
+        {
+          "bm_request_type": 128,
+          "count": 1,
+          "direction": "IN",
+          "ftdi_request": null,
+          "index": null,
+          "requested_length": 521,
+          "usb_request": 6,
+          "value": null
+        },
+        {
+          "bm_request_type": 0,
+          "count": 1,
+          "direction": "OUT",
+          "ftdi_request": null,
+          "index": 0,
+          "requested_length": 0,
+          "usb_request": 9,
+          "value": null
+        }
+      ],
+      "decoded_payload_bytes": 256,
+      "decoded_payload_entropy_bits_per_byte": 3.2266567011575633,
+      "decoded_payload_operation_count": 128,
+      "decoded_payload_sha256": "c5273eeb9db4fc35c5fa2ea587161f12394881a719cb0f92c752b38709c8414f",
+      "decoded_transfer_size_distribution": {
+        "2": 128
+      },
+      "end_time_relative": 5.680992,
+      "endpoints": [
+        {
+          "direction": "OUT",
+          "endpoint": "0x00",
+          "packets": 2,
+          "type": "control"
+        },
+        {
+          "direction": "IN",
+          "endpoint": "0x80",
+          "packets": 260,
+          "type": "control"
+        }
+      ],
+      "name": "enumeration",
+      "packet_count": 262,
+      "repeated_payload_patterns": [
+        {
+          "count": 50,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "0000",
+          "payload_bytes": 2
+        },
+        {
+          "count": 5,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "6900",
+          "payload_bytes": 2
+        },
+        {
+          "count": 4,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "6500",
+          "payload_bytes": 2
+        },
+        {
+          "count": 3,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "3200",
+          "payload_bytes": 2
+        },
+        {
+          "count": 3,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "4400",
+          "payload_bytes": 2
+        },
+        {
+          "count": 3,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "3100",
+          "payload_bytes": 2
+        },
+        {
+          "count": 2,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "0100",
+          "payload_bytes": 2
+        },
+        {
+          "count": 2,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "4469",
+          "payload_bytes": 2
+        },
+        {
+          "count": 2,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "7363",
+          "payload_bytes": 2
+        },
+        {
+          "count": 2,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "6f76",
+          "payload_bytes": 2
+        },
+        {
+          "count": 2,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "6572",
+          "payload_bytes": 2
+        },
+        {
+          "count": 2,
+          "direction": "IN",
+          "endpoint": "0x80",
+          "first_16_hex": "6700",
+          "payload_bytes": 2
+        }
+      ],
+      "start_time_relative": 5.631988,
+      "usb_payload_bytes": 1354
+    }
+  ]
+}
